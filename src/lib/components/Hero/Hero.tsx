@@ -3,7 +3,7 @@ import React from 'react'
 
 function Hero() {
     return (
-        <Box bg='#FAFAFC' position={'relative'} minH={'300px'} height={'min-content'}>
+        <Box bg='#FAFAFC' position={'relative'} minH={'90vh'} height={'min-content'}>
             <Flex justify='flex-end'>
                 <Image
                     display={{ base: 'none', md: 'block' }}
@@ -33,7 +33,7 @@ function Hero() {
                     >
                         Work with the best developers from around the world on our secure flexible and cost-effective platform.
                     </Text>
-                    <Button mt='32px' mb='30px' variant={'primary'} width={'158px'} height={'47px'} >
+                    <Button as={'a'} href="#contact-us" mt='32px' mb='30px' variant={'primary'} width={'158px'} height={'47px'} >
                         Contact us
                     </Button>
 
